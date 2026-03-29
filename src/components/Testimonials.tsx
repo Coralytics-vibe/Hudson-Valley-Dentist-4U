@@ -76,7 +76,7 @@ export default function Testimonials() {
                 {[...Array(5)].map((_, i) => <Star key={i} className="fill-current w-5 h-5" />)}
               </div>
               <p className="text-gray-700 leading-relaxed italic mb-8 grow">
-                "{review.content}"
+                &quot;{review.content}&quot;
               </p>
               <div className="flex items-center gap-3 mt-auto">
                 <div className="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center font-bold text-primary">

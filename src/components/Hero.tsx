@@ -91,9 +91,9 @@ export default function Hero() {
                 ))}
               </div>
               <p className="text-sm font-medium text-gray-800 italic">
-                "She explained everything in detail like no other dentist ever did. Thank you Dr. Cohen for making me feel so comfortable."
+                &quot;She explained everything in detail like no other dentist ever did. Thank you Dr. Cohen for making me feel so comfortable.&quot;
               </p>
-              <p className="text-xs font-bold text-gray-500 mt-2">— Charles Catarelli, New Patient</p>
+              <p className="text-xs font-bold text-gray-500 mt-2">&mdash; Charles Catarelli, New Patient</p>
             </motion.div>
           </motion.div>
           

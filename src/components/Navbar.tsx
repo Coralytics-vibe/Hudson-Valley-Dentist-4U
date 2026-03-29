@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Phone, MapPin } from "lucide-react";
+import { Phone } from "lucide-react";
+import Image from "next/image";
 
 export default function Navbar() {
   return (
@@ -15,8 +16,17 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-20">
           
           <div className="flex-shrink-0 flex items-center gap-2">
-            <div className="w-10 h-10 bg-primary text-white rounded-xl flex items-center justify-center font-serif text-xl font-bold">
-              D4U
+            <div className="w-10 h-10 bg-primary text-white rounded-xl flex items-center justify-center font-serif text-xl font-bold overflow-hidden relative">
+              <Image 
+                src="/logo.png" 
+                alt="D4U Logo" 
+                fill 
+                className="object-cover"
+                onError={(e) => {
+                  e.currentTarget.style.display = 'none';
+                }}
+              />
+              <span className="relative z-10">D4U</span>
             </div>
             <span className="font-serif text-primary text-xl font-bold hidden sm:block tracking-tight">
               Hudson Valley Dentist 4U

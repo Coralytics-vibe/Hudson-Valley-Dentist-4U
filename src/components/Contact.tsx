@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -20,7 +20,7 @@ export default function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-4xl lg:text-5xl font-bold mb-6 font-serif">We'd love to hear from you.</h2>
+            <h2 className="text-4xl lg:text-5xl font-bold mb-6 font-serif">We&apos;d love to hear from you.</h2>
             <p className="text-lg text-white/80 mb-12 max-w-lg leading-relaxed">
               Whether you have a question about our services, need to schedule a consultation, or just want to explore your options, our team is ready to help.
             </p>
